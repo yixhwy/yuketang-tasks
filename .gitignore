@@ -1,0 +1,11 @@
+config.json
+.env
+data/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.idea/
+.vscode/
+*.log
+.DS_Store

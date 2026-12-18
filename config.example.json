@@ -1,0 +1,38 @@
+{
+  "region": "standard",
+  "base_url": "https://www.yuketang.cn",
+  "course_query": "",
+  "course_id": "",
+  "task_filter": {
+    "unfinished": true,
+    "scored_only": true,
+    "types": ["exam", "discussion", "homework"]
+  },
+  "completion": {
+    "allowed_kinds": ["discussion", "homework"],
+    "skip_expired": true,
+    "skip_timed": true
+  },
+  "login": {
+    "method": "qr",
+    "open_qr_image": true
+  },
+  "deepseek": {
+    "base_url": "https://api.deepseek.com",
+    "models": ["deepseek-chat"],
+    "api_key_env": "DEEPSEEK_API_KEY",
+    "timeout_seconds": 60
+  },
+  "mode": "scan",
+  "submission": {
+    "require_confirm": true,
+    "auto_submit": false
+  },
+  "request_delay_seconds": 0.8,
+  "browser": {
+    "channel": "msedge",
+    "headless": false,
+    "profile_dir": "data/browser-profile"
+  },
+  "data_dir": "data"
+}
